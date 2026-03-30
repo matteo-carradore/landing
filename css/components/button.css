@@ -1,0 +1,21 @@
+.btn-gold {
+  display: inline-block;
+  padding: 16px 36px;
+  background-color: transparent;
+  color: #c8a86a;
+  border: 1px solid #c8a86a;
+  font-family: 'Courier Prime', monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.btn-gold:hover {
+  background-color: #c8a86a;
+  color: #0a0a0a;
+  box-shadow: 0 10px 20px rgba(200, 168, 106, 0.2);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,73 @@
+.about-section {
+  padding: 100px 0 50px;
+}
+
+.about-grid {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-text {
+  flex: 2; 
+}
+
+.about-text h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  margin-bottom: 24px;
+  color: #c8a86a;
+  font-style: italic;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.about-stats {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  border-left: 1px solid rgba(200, 168, 106, 0.2);
+  padding-left: 40px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: #c8a86a;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+
+@media (max-width: 768px) {
+  .about-grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .about-stats {
+    border-left: none;
+    border-top: 1px solid rgba(200, 168, 106, 0.2);
+    padding-left: 0;
+    padding-top: 40px;
+    width: 100%;
+  }
+}
